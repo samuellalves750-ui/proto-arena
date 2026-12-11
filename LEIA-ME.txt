@@ -1,0 +1,20 @@
+PROTO // ARENA — protótipo 3D mobile
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador moderno com internet.
+3. O jogo carrega Three.js por CDN, então precisa de internet na primeira abertura.
+
+Como instalar:
+Para aparecer a opção "Instalar app", publique os arquivos em um site com HTTPS
+(por exemplo, GitHub Pages). Depois abra o endereço no Chrome Android e escolha
+"Instalar app" ou "Adicionar à tela inicial".
+
+Controles:
+- Analógico esquerdo: andar.
+- Arrastar o lado direito: olhar/mirar.
+- ATIRAR: disparar.
+- PULSO: habilidade de demonstração.
+
+Este é um protótipo inicial: não é o VALORANT oficial, ainda não tem multiplayer,
+sistema completo de armas, mapas oficiais ou agentes licenciados.
